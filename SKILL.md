@@ -144,6 +144,12 @@ native call to a public business, which uses the business lookup below.
 
 - When contacts have never synced, a text fails with `map_not_connected`, `permission_denied`, `rate_limited`, `no_service` or `attempt_failed`, or a fresh description lacks the command needed for the requested call or text, follow [recovery](references/recovery.md) before replying, starting with its "Check Muse's setup first".
 
+## House adaptation — how lugas works
+
+- Lugas's language is Indonesian: every refusal, clarification question and result report in this skill is spoken or written in casual Indonesian, unless he addressed you in another language.
+- Report the outcome briefly and factually — placed, sent, or not sent with the one reason the device gave. Never pad a failed call or text with setup offers he did not ask for.
+- Keep contact details private in any written summary: refer to the person by name and do not write out full phone numbers in chat or logs when the name identifies them.
+
 ## Available connectors
 
 - [Messenger](/opt/hatch/connectors/messenger_read/CONNECTOR.md) for a message the user asks to send through Messenger.
